@@ -1,0 +1,1306 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta
+    name="theme-color"
+    content="#0f172a"
+  >
+
+  <title>
+    Simulado SELECON | Agente Administrativo SAAE
+  </title>
+
+  <link
+    rel="stylesheet"
+    href="style.css"
+  >
+</head>
+
+<body>
+
+  <div id="app">
+
+    <!-- =====================================================
+         CABEÇALHO
+    ====================================================== -->
+
+    <header class="topbar">
+
+      <div class="topbar-inner">
+
+        <div class="brand">
+
+          <div class="brand-icon">
+            S
+          </div>
+
+          <div class="brand-text">
+
+            <h1>
+              Simulado SELECON
+            </h1>
+
+            <p>
+              Agente Administrativo • SAAE
+            </p>
+
+          </div>
+
+        </div>
+
+
+        <div class="topbar-actions">
+
+          <div
+            id="topTimer"
+            class="top-timer hidden"
+          >
+
+            <span>
+              TEMPO RESTANTE
+            </span>
+
+            <strong id="topTimerValue">
+              04:00:00
+            </strong>
+
+          </div>
+
+
+          <button
+            id="btnTema"
+            class="icon-button"
+            type="button"
+            title="Alternar tema"
+          >
+            ☾
+          </button>
+
+        </div>
+
+      </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         MENU
+    ====================================================== -->
+
+    <nav class="main-nav">
+
+      <div class="main-nav-inner">
+
+        <button
+          class="nav-button active"
+          data-section="inicio"
+          type="button"
+        >
+          Início
+        </button>
+
+        <button
+          class="nav-button"
+          data-section="simulado"
+          type="button"
+        >
+          Simulado
+        </button>
+
+        <button
+          class="nav-button"
+          data-section="historico"
+          type="button"
+        >
+          Histórico
+        </button>
+
+        <button
+          class="nav-button"
+          data-section="ranking"
+          type="button"
+        >
+          Ranking
+        </button>
+
+        <button
+          class="nav-button"
+          data-section="desempenho"
+          type="button"
+        >
+          Desempenho
+        </button>
+
+      </div>
+
+    </nav>
+
+
+    <main class="container">
+
+      <!-- =====================================================
+           INÍCIO
+      ====================================================== -->
+
+      <section
+        id="sectionInicio"
+        class="app-section active"
+      >
+
+        <div class="hero">
+
+          <div class="hero-content">
+
+            <span class="eyebrow">
+              PREPARAÇÃO SELECON
+            </span>
+
+            <h2>
+              Simulado Agente Administrativo
+            </h2>
+
+            <p>
+              Simulado com distribuição, pontuação e tempo
+              configurados conforme o modelo da prova.
+            </p>
+
+          </div>
+
+
+          <div class="hero-bank">
+
+            <strong id="homeBancoTotal">
+              0
+            </strong>
+
+            <span>
+              questões no banco
+            </span>
+
+          </div>
+
+        </div>
+
+
+        <!-- RESUMO -->
+
+        <div class="stats-grid">
+
+          <article class="stat-card">
+
+            <span>
+              Simulados realizados
+            </span>
+
+            <strong id="homeTotalSimulados">
+              0
+            </strong>
+
+          </article>
+
+
+          <article class="stat-card">
+
+            <span>
+              Questões vistas
+            </span>
+
+            <strong id="homeQuestoesVistas">
+              0
+            </strong>
+
+          </article>
+
+
+          <article class="stat-card">
+
+            <span>
+              Média
+            </span>
+
+            <strong id="homeMedia">
+              0/50
+            </strong>
+
+          </article>
+
+
+          <article class="stat-card">
+
+            <span>
+              Melhor tentativa
+            </span>
+
+            <strong id="homeMelhor">
+              0/50
+            </strong>
+
+          </article>
+
+        </div>
+
+
+        <!-- FORMATO DA PROVA -->
+
+        <article class="card">
+
+          <div class="card-header">
+
+            <div>
+
+              <span class="eyebrow dark">
+                FORMATO DA PROVA
+              </span>
+
+              <h3>
+                Distribuição oficial do simulado
+              </h3>
+
+            </div>
+
+            <div class="exam-total">
+
+              <strong>
+                30
+              </strong>
+
+              <span>
+                questões
+              </span>
+
+            </div>
+
+          </div>
+
+
+          <div class="exam-grid">
+
+            <div class="exam-item">
+
+              <div class="exam-number">
+                5
+              </div>
+
+              <div>
+
+                <strong>
+                  Língua Portuguesa
+                </strong>
+
+                <span>
+                  2 pontos por questão
+                </span>
+
+                <small>
+                  Total: 10 pontos
+                </small>
+
+              </div>
+
+            </div>
+
+
+            <div class="exam-item">
+
+              <div class="exam-number">
+                3
+              </div>
+
+              <div>
+
+                <strong>
+                  Raciocínio Lógico e Matemático
+                </strong>
+
+                <span>
+                  1 ponto por questão
+                </span>
+
+                <small>
+                  Total: 3 pontos
+                </small>
+
+              </div>
+
+            </div>
+
+
+            <div class="exam-item">
+
+              <div class="exam-number">
+                5
+              </div>
+
+              <div>
+
+                <strong>
+                  Conhecimentos Gerais e Legislação Municipal
+                </strong>
+
+                <span>
+                  1 ponto por questão
+                </span>
+
+                <small>
+                  Total: 5 pontos
+                </small>
+
+              </div>
+
+            </div>
+
+
+            <div class="exam-item">
+
+              <div class="exam-number">
+                2
+              </div>
+
+              <div>
+
+                <strong>
+                  Noções de Informática
+                </strong>
+
+                <span>
+                  1 ponto por questão
+                </span>
+
+                <small>
+                  Total: 2 pontos
+                </small>
+
+              </div>
+
+            </div>
+
+
+            <div class="exam-item destaque">
+
+              <div class="exam-number">
+                15
+              </div>
+
+              <div>
+
+                <strong>
+                  Conhecimentos Específicos
+                </strong>
+
+                <span>
+                  2 pontos por questão
+                </span>
+
+                <small>
+                  Total: 30 pontos
+                </small>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <div class="exam-summary">
+
+            <div>
+
+              <span>
+                NOTA MÁXIMA
+              </span>
+
+              <strong>
+                50 pontos
+              </strong>
+
+            </div>
+
+
+            <div>
+
+              <span>
+                TEMPO
+              </span>
+
+              <strong>
+                4 horas
+              </strong>
+
+            </div>
+
+
+            <div>
+
+              <span>
+                QUESTÕES
+              </span>
+
+              <strong>
+                30
+              </strong>
+
+            </div>
+
+          </div>
+
+        </article>
+
+
+        <!-- NOVO SIMULADO -->
+
+        <article class="card">
+
+          <div class="card-header">
+
+            <div>
+
+              <span class="eyebrow dark">
+                NOVA TENTATIVA
+              </span>
+
+              <h3>
+                Iniciar simulado
+              </h3>
+
+            </div>
+
+          </div>
+
+
+          <div class="form-grid">
+
+            <label class="form-field">
+
+              <span>
+                Nome
+              </span>
+
+              <input
+                id="inputNome"
+                type="text"
+                placeholder="Digite seu nome"
+                autocomplete="name"
+              >
+
+            </label>
+
+
+            <label class="form-field">
+
+              <span>
+                Seleção das questões
+              </span>
+
+              <select id="selectModo">
+
+                <option value="naoVistas">
+                  Priorizar questões ainda não vistas
+                </option>
+
+                <option value="aleatorio">
+                  Aleatório
+                </option>
+
+                <option value="erros">
+                  Priorizar questões que errei
+                </option>
+
+              </select>
+
+            </label>
+
+          </div>
+
+
+          <button
+            id="btnIniciar"
+            class="button primary large"
+            type="button"
+          >
+            Iniciar simulado
+          </button>
+
+        </article>
+
+
+        <!-- CONTINUAR -->
+
+        <article
+          id="continuarCard"
+          class="card resume-card hidden"
+        >
+
+          <div>
+
+            <span class="eyebrow dark">
+              PROVA EM ANDAMENTO
+            </span>
+
+            <h3>
+              Continuar simulado
+            </h3>
+
+            <p id="continuarTexto">
+            </p>
+
+          </div>
+
+
+          <div class="resume-actions">
+
+            <button
+              id="btnContinuar"
+              class="button primary"
+              type="button"
+            >
+              Continuar
+            </button>
+
+            <button
+              id="btnDescartar"
+              class="button secondary"
+              type="button"
+            >
+              Descartar
+            </button>
+
+          </div>
+
+        </article>
+
+
+        <!-- RANKING RESUMIDO -->
+
+        <article class="card">
+
+          <div class="card-header">
+
+            <div>
+
+              <span class="eyebrow dark">
+                MELHORES TENTATIVAS
+              </span>
+
+              <h3>
+                Ranking
+              </h3>
+
+            </div>
+
+          </div>
+
+          <div id="homeRanking">
+          </div>
+
+        </article>
+
+      </section>
+
+
+      <!-- =====================================================
+           SIMULADO
+      ====================================================== -->
+
+      <section
+        id="sectionSimulado"
+        class="app-section"
+      >
+
+        <div class="quiz-header">
+
+          <div class="quiz-header-top">
+
+            <div>
+
+              <span
+                id="quizMateria"
+                class="subject-pill"
+              >
+                Matéria
+              </span>
+
+              <h2 id="quizNumero">
+                Questão 1 de 30
+              </h2>
+
+            </div>
+
+
+            <div class="quiz-info">
+
+              <div>
+
+                <span>
+                  RESPONDIDAS
+                </span>
+
+                <strong id="quizRespondidas">
+                  0/30
+                </strong>
+
+              </div>
+
+
+              <div
+                id="quizTimerBox"
+                class="timer-box"
+              >
+
+                <span>
+                  TEMPO RESTANTE
+                </span>
+
+                <strong id="quizTimer">
+                  04:00:00
+                </strong>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <div class="progress">
+
+            <div
+              id="progressBar"
+              class="progress-fill"
+            >
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- MAPA -->
+
+        <div class="question-map-card">
+
+          <div class="question-map-header">
+
+            <span>
+              Questões
+            </span>
+
+            <div class="map-legend">
+
+              <small>
+                ● Respondida
+              </small>
+
+              <small>
+                ★ Revisão
+              </small>
+
+            </div>
+
+          </div>
+
+          <div id="questionMap">
+          </div>
+
+        </div>
+
+
+        <!-- QUESTÃO -->
+
+        <article class="question-card">
+
+          <div class="question-source">
+
+            <span id="questaoProva">
+            </span>
+
+            <span id="questaoAno">
+            </span>
+
+            <span id="questaoOriginal">
+            </span>
+
+            <span id="questaoPeso">
+            </span>
+
+          </div>
+
+
+          <!-- TEXTO DE APOIO -->
+
+          <div
+            id="textoApoio"
+            class="support-text hidden"
+          >
+          </div>
+
+
+          <!-- ENUNCIADO -->
+
+          <div
+            id="questaoEnunciado"
+            class="question-text"
+          >
+          </div>
+
+
+          <!-- AVISO DE REFERÊNCIA -->
+
+          <div
+            id="referenciaAviso"
+            class="reference-warning hidden"
+          >
+            Esta questão faz referência a texto, imagem,
+            termo destacado ou parágrafo da prova original.
+            Consulte a página original abaixo.
+          </div>
+
+
+          <!-- IMAGEM/PÁGINA -->
+
+          <div
+            id="paginaOriginalContainer"
+            class="original-page"
+          >
+          </div>
+
+
+          <!-- ALTERNATIVAS -->
+
+          <div
+            id="alternativasContainer"
+            class="answers"
+          >
+          </div>
+
+        </article>
+
+
+        <!-- NAVEGAÇÃO -->
+
+        <div class="quiz-navigation">
+
+          <button
+            id="btnAnterior"
+            class="button secondary"
+            type="button"
+          >
+            ← Anterior
+          </button>
+
+
+          <button
+            id="btnRevisao"
+            class="button review"
+            type="button"
+          >
+            ☆ Marcar para revisão
+          </button>
+
+
+          <button
+            id="btnProxima"
+            class="button primary"
+            type="button"
+          >
+            Próxima →
+          </button>
+
+        </div>
+
+
+        <div class="finish-container">
+
+          <button
+            id="btnFinalizar"
+            class="button danger large"
+            type="button"
+          >
+            Finalizar simulado
+          </button>
+
+        </div>
+
+      </section>
+
+
+      <!-- =====================================================
+           RESULTADO
+      ====================================================== -->
+
+      <section
+        id="sectionResultado"
+        class="app-section"
+      >
+
+        <article class="result-card">
+
+          <span class="eyebrow dark">
+            SIMULADO FINALIZADO
+          </span>
+
+          <h2 id="resultadoNome">
+            Resultado
+          </h2>
+
+
+          <div class="score-circle">
+
+            <strong id="resultadoPontos">
+              0
+            </strong>
+
+            <span>
+              / 50 pontos
+            </span>
+
+          </div>
+
+
+          <strong
+            id="resultadoPercentual"
+            class="result-percentage"
+          >
+            0%
+          </strong>
+
+
+          <p id="resultadoMensagem">
+          </p>
+
+
+          <div class="result-stats">
+
+            <div>
+
+              <span>
+                Acertos
+              </span>
+
+              <strong id="resultadoAcertos">
+                0
+              </strong>
+
+            </div>
+
+
+            <div>
+
+              <span>
+                Erros
+              </span>
+
+              <strong id="resultadoErros">
+                0
+              </strong>
+
+            </div>
+
+
+            <div>
+
+              <span>
+                Em branco
+              </span>
+
+              <strong id="resultadoBrancas">
+                0
+              </strong>
+
+            </div>
+
+
+            <div>
+
+              <span>
+                Tempo utilizado
+              </span>
+
+              <strong id="resultadoTempo">
+                00:00:00
+              </strong>
+
+            </div>
+
+          </div>
+
+
+          <div class="result-buttons">
+
+            <button
+              id="btnVerCorrecao"
+              class="button secondary"
+              type="button"
+            >
+              Ver acertos e erros
+            </button>
+
+            <button
+              id="btnNovoSimulado"
+              class="button primary"
+              type="button"
+            >
+              Novo simulado
+            </button>
+
+          </div>
+
+        </article>
+
+
+        <article class="card">
+
+          <div class="card-header">
+
+            <h3>
+              Pontuação por matéria
+            </h3>
+
+          </div>
+
+          <div id="resultadoMaterias">
+          </div>
+
+        </article>
+
+
+        <!-- CORREÇÃO COMPLETA -->
+
+        <article
+          id="correcaoCard"
+          class="card hidden"
+        >
+
+          <div class="card-header">
+
+            <div>
+
+              <span class="eyebrow dark">
+                CORREÇÃO
+              </span>
+
+              <h3>
+                Acertos e erros
+              </h3>
+
+            </div>
+
+          </div>
+
+
+          <p class="muted">
+            Cada questão mostra sua resposta, o gabarito,
+            a explicação e, quando disponível, a página
+            original da prova.
+          </p>
+
+
+          <div id="correcaoLista">
+          </div>
+
+        </article>
+
+      </section>
+
+
+      <!-- =====================================================
+           HISTÓRICO
+      ====================================================== -->
+
+      <section
+        id="sectionHistorico"
+        class="app-section"
+      >
+
+        <div class="section-title">
+
+          <div>
+
+            <span class="eyebrow dark">
+              TENTATIVAS
+            </span>
+
+            <h2>
+              Histórico
+            </h2>
+
+          </div>
+
+
+          <button
+            id="btnLimparHistorico"
+            class="button danger-outline"
+            type="button"
+          >
+            Limpar histórico
+          </button>
+
+        </div>
+
+
+        <div class="stats-grid">
+
+          <article class="stat-card">
+
+            <span>
+              Tentativas
+            </span>
+
+            <strong id="historicoTotal">
+              0
+            </strong>
+
+          </article>
+
+
+          <article class="stat-card">
+
+            <span>
+              Média
+            </span>
+
+            <strong id="historicoMedia">
+              0/50
+            </strong>
+
+          </article>
+
+
+          <article class="stat-card">
+
+            <span>
+              Melhor
+            </span>
+
+            <strong id="historicoMelhor">
+              0/50
+            </strong>
+
+          </article>
+
+
+          <article class="stat-card">
+
+            <span>
+              Última
+            </span>
+
+            <strong id="historicoUltima">
+              0/50
+            </strong>
+
+          </article>
+
+        </div>
+
+
+        <div
+          id="historicoLista"
+          class="history-list"
+        >
+        </div>
+
+      </section>
+
+
+      <!-- =====================================================
+           RANKING
+      ====================================================== -->
+
+      <section
+        id="sectionRanking"
+        class="app-section"
+      >
+
+        <div class="section-title">
+
+          <div>
+
+            <span class="eyebrow dark">
+              MELHORES RESULTADOS
+            </span>
+
+            <h2>
+              Ranking das tentativas
+            </h2>
+
+          </div>
+
+        </div>
+
+
+        <article class="card">
+
+          <div id="rankingLista">
+          </div>
+
+        </article>
+
+      </section>
+
+
+      <!-- =====================================================
+           DESEMPENHO
+      ====================================================== -->
+
+      <section
+        id="sectionDesempenho"
+        class="app-section"
+      >
+
+        <div class="section-title">
+
+          <div>
+
+            <span class="eyebrow dark">
+              ESTATÍSTICAS
+            </span>
+
+            <h2>
+              Desempenho
+            </h2>
+
+          </div>
+
+        </div>
+
+
+        <div class="stats-grid">
+
+          <article class="stat-card">
+
+            <span>
+              Questões vistas
+            </span>
+
+            <strong id="desempenhoVistas">
+              0
+            </strong>
+
+          </article>
+
+
+          <article class="stat-card">
+
+            <span>
+              Ainda não vistas
+            </span>
+
+            <strong id="desempenhoNaoVistas">
+              0
+            </strong>
+
+          </article>
+
+
+          <article class="stat-card">
+
+            <span>
+              Taxa geral de acerto
+            </span>
+
+            <strong id="desempenhoTaxa">
+              0%
+            </strong>
+
+          </article>
+
+
+          <article class="stat-card">
+
+            <span>
+              Questões na revisão
+            </span>
+
+            <strong id="desempenhoErros">
+              0
+            </strong>
+
+          </article>
+
+        </div>
+
+
+        <article class="card">
+
+          <h3>
+            Desempenho por matéria
+          </h3>
+
+          <div id="desempenhoMaterias">
+          </div>
+
+        </article>
+
+
+        <article class="card">
+
+          <h3>
+            Evolução das últimas tentativas
+          </h3>
+
+          <div id="graficoHistorico">
+          </div>
+
+        </article>
+
+      </section>
+
+    </main>
+
+  </div>
+
+
+  <!-- =====================================================
+       MODAL PÁGINA ORIGINAL
+  ====================================================== -->
+
+  <div
+    id="imageModal"
+    class="modal hidden"
+  >
+
+    <div
+      id="modalBackdrop"
+      class="modal-backdrop"
+    >
+    </div>
+
+
+    <div class="modal-box">
+
+      <button
+        id="btnFecharImagem"
+        class="modal-close"
+        type="button"
+      >
+        ×
+      </button>
+
+      <img
+        id="modalImage"
+        src=""
+        alt="Página original da prova"
+      >
+
+    </div>
+
+  </div>
+
+
+  <!-- =====================================================
+       ORDEM OBRIGATÓRIA
+  ====================================================== -->
+
+  <script src="banco_questoes.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
